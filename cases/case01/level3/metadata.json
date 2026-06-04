@@ -1,0 +1,38 @@
+{
+  "source_case": "example1",
+  "seed": 852672538,
+  "level": 3,
+  "source_example_id": "example1",
+  "fault_nodes": [
+    "Canberra1",
+    "Sydney1"
+  ],
+  "error_families": [
+    "policy"
+  ],
+  "error_operations": [
+    {
+      "node": "Canberra1",
+      "family": "policy",
+      "rule": "remove-send-community-1-Canberra1-to-Melbourne1",
+      "op_type": "delete_line",
+      "target": "send-community toward Melbourne1",
+      "before": " neighbor 10.0.0.11 send-community",
+      "after": "",
+      "expected_impact": "Break preferred-path policy propagation by removing send-community"
+    },
+    {
+      "node": "Sydney1",
+      "family": "policy",
+      "rule": "remove-send-community-1-Sydney1-to-Canberra2",
+      "op_type": "delete_line",
+      "target": "send-community toward Canberra2",
+      "before": " neighbor 10.0.0.1 send-community",
+      "after": "",
+      "expected_impact": "Break preferred-path policy propagation by removing send-community"
+    }
+  ],
+  "policy_context_used": true,
+  "profile": "cisco_bgp",
+  "generated_at": "2026-05-02T05:56:34.273259+00:00"
+}

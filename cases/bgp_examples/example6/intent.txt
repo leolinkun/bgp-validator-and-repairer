@@ -1,0 +1,1 @@
+All devices utilize the BGP protocol. Create BGP links between each device and implement the necessary routing policies to enforce that traffic originating from NewYork and destined for Toronto must traverse the designated route (NewYork, Chicago, Toronto).

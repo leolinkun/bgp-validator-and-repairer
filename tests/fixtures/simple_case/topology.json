@@ -1,0 +1,26 @@
+{
+  "nodes": [
+    {"name": "R1", "AS": 65001},
+    {"name": "R2", "AS": 65002},
+    {"name": "R3", "AS": 65003},
+    {"name": "R4", "AS": 65004, "lo0": "172.16.4.1/24"}
+  ],
+  "edges": [
+    {
+      "node1": {"name": "R1", "interface": "GigabitEthernet0/0", "ip address": "10.0.12.1/30"},
+      "node2": {"name": "R2", "interface": "GigabitEthernet0/0", "ip address": "10.0.12.2/30"}
+    },
+    {
+      "node1": {"name": "R1", "interface": "GigabitEthernet0/1", "ip address": "10.0.13.1/30"},
+      "node2": {"name": "R3", "interface": "GigabitEthernet0/0", "ip address": "10.0.13.2/30"}
+    },
+    {
+      "node1": {"name": "R2", "interface": "GigabitEthernet0/1", "ip address": "10.0.24.1/30"},
+      "node2": {"name": "R4", "interface": "GigabitEthernet0/0", "ip address": "10.0.24.2/30"}
+    },
+    {
+      "node1": {"name": "R3", "interface": "GigabitEthernet0/1", "ip address": "10.0.34.1/30"},
+      "node2": {"name": "R4", "interface": "GigabitEthernet0/1", "ip address": "10.0.34.2/30"}
+    }
+  ]
+}

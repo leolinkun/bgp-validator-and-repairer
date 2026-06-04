@@ -1,0 +1,1 @@
+Configure BGP protocol on all nodes. Apply path selection policies favoring path (PaloAlto, LosAngeles, Atlanta, Vienna) over (PaloAlto, Denver, Chicago, Vienna) for PaloAlto-to-Vienna traffic flows.

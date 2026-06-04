@@ -1,0 +1,26 @@
+{
+  "checks": [
+    {
+      "source": "Columbus",
+      "destination": "Detroit",
+      "preferred_path": [
+        "Columbus",
+        "Bethesda",
+        "WhitePlain",
+        "Chicago",
+        "StLouis",
+        "Detroit"
+      ],
+      "disfavored_paths": [
+        [
+          "Columbus",
+          "NewYork",
+          "WhitePlain",
+          "Chicago",
+          "StLouis",
+          "Detroit"
+        ]
+      ]
+    }
+  ]
+}

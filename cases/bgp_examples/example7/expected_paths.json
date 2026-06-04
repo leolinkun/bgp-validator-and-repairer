@@ -1,0 +1,18 @@
+{
+  "checks": [
+    {
+      "source": "BeaconHill",
+      "destination": "BlueBellHi",
+      "preferred_path": [
+        "BeaconHill",
+        "Dunkirk",
+        "Kent",
+        "Wye",
+        "NTLWye",
+        "Cranbrook",
+        "BlueBellHi"
+      ],
+      "disfavored_paths": []
+    }
+  ]
+}

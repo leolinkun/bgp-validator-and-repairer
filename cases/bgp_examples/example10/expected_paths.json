@@ -1,0 +1,17 @@
+{
+  "checks": [
+    {
+      "source": "BARRnetPal",
+      "destination": "NorthWestN",
+      "preferred_path": [
+        "BARRnetPal",
+        "SanDiegoSu",
+        "SEQSUINETR",
+        "NCSAUniver",
+        "NCARBoulde",
+        "NorthWestN"
+      ],
+      "disfavored_paths": []
+    }
+  ]
+}

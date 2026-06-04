@@ -1,0 +1,24 @@
+{
+  "checks": [
+    {
+      "source": "Casa",
+      "destination": "Rabat",
+      "preferred_path": [
+        "Casa",
+        "NodeID6",
+        "NodeID15",
+        "Rabat"
+      ],
+      "disfavored_paths": [
+        [
+          "Casa",
+          "Tanger",
+          "Fes",
+          "Marrkech",
+          "Agadir",
+          "Rabat"
+        ]
+      ]
+    }
+  ]
+}

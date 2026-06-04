@@ -1,0 +1,1 @@
+Each device runs BGP protocol. Establish BGP connections between each device and configure appropriate routing policies to ensure that traffic from Casa to Rabat prefers the path (Casa, NodeID6, NodeID15, Rabat) over path (Casa, Tanger, Fes, Marrkech, Agadir, Rabat).

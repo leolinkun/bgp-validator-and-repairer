@@ -1,0 +1,9 @@
+{
+  "source_example_id": "example19",
+  "source_case": "example19",
+  "intent_family": "preference",
+  "source": "SantaClara",
+  "destination": "Washington",
+  "config_node_count": 8,
+  "original_example_id": "example49"
+}

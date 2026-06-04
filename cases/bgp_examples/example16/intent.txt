@@ -1,0 +1,1 @@
+Configure BGP protocol on all nodes. Apply path selection policies favoring path (Melbourne2, Hobart, Melbourne1) over (Melbourne2, Adelaide2, Adelaide1, Melbourne1) for Melbourne2-to-Melbourne1 traffic flows.

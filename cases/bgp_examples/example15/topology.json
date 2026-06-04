@@ -1,0 +1,286 @@
+{
+  "nodes": [
+    {
+      "name": "Atlanta",
+      "AS": 10
+    },
+    {
+      "name": "Dallas",
+      "AS": 20
+    },
+    {
+      "name": "Houston",
+      "AS": 30
+    },
+    {
+      "name": "LosAngeles",
+      "AS": 40
+    },
+    {
+      "name": "Miami",
+      "AS": 50
+    },
+    {
+      "name": "NewYork",
+      "AS": 60
+    },
+    {
+      "name": "Newark",
+      "AS": 70
+    },
+    {
+      "name": "PeerSanFrancis",
+      "AS": 10010
+    },
+    {
+      "name": "SanFrancis",
+      "AS": 80
+    },
+    {
+      "name": "Washington",
+      "AS": 90
+    }
+  ],
+  "edges": [
+    {
+      "node1": {
+        "name": "Atlanta",
+        "interface": "Fa1/1",
+        "ip address": "10.0.0.13/31"
+      },
+      "node2": {
+        "name": "SanFrancis",
+        "interface": "Fa0/0",
+        "ip address": "10.0.0.12/31"
+      }
+    },
+    {
+      "node1": {
+        "name": "Atlanta",
+        "interface": "Fa1/0",
+        "ip address": "10.0.0.29/31"
+      },
+      "node2": {
+        "name": "Newark",
+        "interface": "Fa0/0",
+        "ip address": "10.0.0.28/31"
+      }
+    },
+    {
+      "node1": {
+        "name": "Atlanta",
+        "interface": "Fa2/0",
+        "ip address": "10.0.0.33/31"
+      },
+      "node2": {
+        "name": "Washington",
+        "interface": "Fa0/0",
+        "ip address": "10.0.0.32/31"
+      }
+    },
+    {
+      "node1": {
+        "name": "Atlanta",
+        "interface": "Fa0/1",
+        "ip address": "10.0.0.36/31"
+      },
+      "node2": {
+        "name": "Miami",
+        "interface": "Fa0/0",
+        "ip address": "10.0.0.37/31"
+      }
+    },
+    {
+      "node1": {
+        "name": "Atlanta",
+        "interface": "Fa0/0",
+        "ip address": "10.0.0.38/31"
+      },
+      "node2": {
+        "name": "Dallas",
+        "interface": "Fa0/0",
+        "ip address": "10.0.0.39/31"
+      }
+    },
+    {
+      "node1": {
+        "name": "Dallas",
+        "interface": "Fa0/1",
+        "ip address": "10.0.0.7/31"
+      },
+      "node2": {
+        "name": "Houston",
+        "interface": "Fa0/0",
+        "ip address": "10.0.0.6/31"
+      }
+    },
+    {
+      "node1": {
+        "name": "Dallas",
+        "interface": "Fa1/1",
+        "ip address": "10.0.0.15/31"
+      },
+      "node2": {
+        "name": "SanFrancis",
+        "interface": "Fa0/1",
+        "ip address": "10.0.0.14/31"
+      }
+    },
+    {
+      "node1": {
+        "name": "Dallas",
+        "interface": "Fa1/0",
+        "ip address": "10.0.0.31/31"
+      },
+      "node2": {
+        "name": "Newark",
+        "interface": "Fa0/1",
+        "ip address": "10.0.0.30/31"
+      }
+    },
+    {
+      "node1": {
+        "name": "Dallas",
+        "interface": "Fa2/0",
+        "ip address": "10.0.0.35/31"
+      },
+      "node2": {
+        "name": "Washington",
+        "interface": "Fa0/1",
+        "ip address": "10.0.0.34/31"
+      }
+    },
+    {
+      "node1": {
+        "name": "Houston",
+        "interface": "Fa1/0",
+        "ip address": "10.0.0.0/31"
+      },
+      "node2": {
+        "name": "Miami",
+        "interface": "Fa0/1",
+        "ip address": "10.0.0.1/31"
+      }
+    },
+    {
+      "node1": {
+        "name": "Houston",
+        "interface": "Fa0/1",
+        "ip address": "10.0.0.2/31"
+      },
+      "node2": {
+        "name": "LosAngeles",
+        "interface": "Fa0/0",
+        "ip address": "10.0.0.3/31"
+      }
+    },
+    {
+      "node1": {
+        "name": "Houston",
+        "interface": "Fa1/1",
+        "ip address": "10.0.0.4/31"
+      },
+      "node2": {
+        "name": "NewYork",
+        "interface": "Fa0/0",
+        "ip address": "10.0.0.5/31"
+      }
+    },
+    {
+      "node1": {
+        "name": "LosAngeles",
+        "interface": "Fa1/0",
+        "ip address": "10.0.0.18/31"
+      },
+      "node2": {
+        "name": "NewYork",
+        "interface": "Fa0/1",
+        "ip address": "10.0.0.19/31"
+      }
+    },
+    {
+      "node1": {
+        "name": "LosAngeles",
+        "interface": "Fa0/1",
+        "ip address": "10.0.0.20/31"
+      },
+      "node2": {
+        "name": "Miami",
+        "interface": "Fa1/0",
+        "ip address": "10.0.0.21/31"
+      }
+    },
+    {
+      "node1": {
+        "name": "Miami",
+        "interface": "Fa1/1",
+        "ip address": "10.0.0.23/31"
+      },
+      "node2": {
+        "name": "NewYork",
+        "interface": "Fa1/0",
+        "ip address": "10.0.0.22/31"
+      }
+    },
+    {
+      "node1": {
+        "name": "NewYork",
+        "interface": "Fa1/1",
+        "ip address": "10.0.0.24/31"
+      },
+      "node2": {
+        "name": "Newark",
+        "interface": "Fa1/0",
+        "ip address": "10.0.0.25/31"
+      }
+    },
+    {
+      "node1": {
+        "name": "Newark",
+        "interface": "Fa1/1",
+        "ip address": "10.0.0.9/31"
+      },
+      "node2": {
+        "name": "SanFrancis",
+        "interface": "Fa1/0",
+        "ip address": "10.0.0.8/31"
+      }
+    },
+    {
+      "node1": {
+        "name": "Newark",
+        "interface": "Fa2/0",
+        "ip address": "10.0.0.26/31"
+      },
+      "node2": {
+        "name": "Washington",
+        "interface": "Fa1/0",
+        "ip address": "10.0.0.27/31"
+      }
+    },
+    {
+      "node1": {
+        "name": "PeerSanFrancis",
+        "interface": "Fa0/0",
+        "ip address": "10.0.0.17/31"
+      },
+      "node2": {
+        "name": "SanFrancis",
+        "interface": "Fa1/1",
+        "ip address": "10.0.0.16/31"
+      }
+    },
+    {
+      "node1": {
+        "name": "SanFrancis",
+        "interface": "Fa2/0",
+        "ip address": "10.0.0.10/31"
+      },
+      "node2": {
+        "name": "Washington",
+        "interface": "Fa1/1",
+        "ip address": "10.0.0.11/31"
+      }
+    }
+  ]
+}

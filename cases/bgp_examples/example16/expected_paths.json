@@ -1,0 +1,21 @@
+{
+  "checks": [
+    {
+      "source": "Melbourne2",
+      "destination": "Melbourne1",
+      "preferred_path": [
+        "Melbourne2",
+        "Hobart",
+        "Melbourne1"
+      ],
+      "disfavored_paths": [
+        [
+          "Melbourne2",
+          "Adelaide2",
+          "Adelaide1",
+          "Melbourne1"
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+Each device runs BGP protocol. Establish BGP connections between each device and configure appropriate routing policies to ensure that traffic from Calgary to Vancouver prefers the path (Calgary, Edmonton, Vancouver) over path (Calgary, Saskatoon, Vancouver).

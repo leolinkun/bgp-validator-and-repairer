@@ -1,0 +1,21 @@
+{
+  "checks": [
+    {
+      "source": "SantaClara",
+      "destination": "Washington",
+      "preferred_path": [
+        "SantaClara",
+        "Phoenix",
+        "Washington"
+      ],
+      "disfavored_paths": [
+        [
+          "SantaClara",
+          "Pittsburgh",
+          "Baltimore",
+          "Washington"
+        ]
+      ]
+    }
+  ]
+}

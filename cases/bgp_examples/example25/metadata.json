@@ -1,0 +1,9 @@
+{
+  "source_example_id": "example25",
+  "source_case": "example25",
+  "intent_family": "preference",
+  "source": "BARRnetPal",
+  "destination": "MeritUnivo",
+  "config_node_count": 14,
+  "original_example_id": "example55"
+}

@@ -1,0 +1,17 @@
+{
+  "checks": [
+    {
+      "source": "Sydney1",
+      "destination": "Sydney2",
+      "preferred_path": [
+        "Sydney1",
+        "Canberra2",
+        "Canberra1",
+        "Melbourne1",
+        "Melbourne2",
+        "Sydney2"
+      ],
+      "disfavored_paths": []
+    }
+  ]
+}

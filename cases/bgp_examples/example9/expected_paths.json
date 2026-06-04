@@ -1,0 +1,15 @@
+{
+  "checks": [
+    {
+      "source": "Regina",
+      "destination": "Toronto",
+      "preferred_path": [
+        "Regina",
+        "Winnipeg",
+        "Saskatoon",
+        "Toronto"
+      ],
+      "disfavored_paths": []
+    }
+  ]
+}

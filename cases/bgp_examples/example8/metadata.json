@@ -1,0 +1,9 @@
+{
+  "source_example_id": "example8",
+  "source_case": "example8",
+  "intent_family": "strict_path",
+  "source": "Casa",
+  "destination": "Rabat",
+  "config_node_count": 17,
+  "original_example_id": "example38"
+}

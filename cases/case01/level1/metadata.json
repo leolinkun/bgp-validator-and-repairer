@@ -1,0 +1,27 @@
+{
+  "source_case": "example1",
+  "seed": 852672538,
+  "level": 1,
+  "source_example_id": "example1",
+  "fault_nodes": [
+    "Brisbane1"
+  ],
+  "error_families": [
+    "syntax"
+  ],
+  "error_operations": [
+    {
+      "node": "Brisbane1",
+      "family": "syntax",
+      "rule": "typo-route-map-header-Brisbane1",
+      "op_type": "replace_line",
+      "target": "route-map header",
+      "before": "route-map RMap_Brisbane1_from_Sydney1 deny 10",
+      "after": "route-mp RMap_Brisbane1_from_Sydney1 deny 10",
+      "expected_impact": "Break the route-map header syntax"
+    }
+  ],
+  "policy_context_used": false,
+  "profile": "cisco_bgp",
+  "generated_at": "2026-05-02T05:56:34.268185+00:00"
+}

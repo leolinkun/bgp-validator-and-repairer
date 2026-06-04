@@ -1,0 +1,1 @@
+Set up BGP process on each router. Configure appropriate routing policies on nodes to ensure that traffic from Seattle to Chicago prioritizes route (Seattle, Vancouver, Toronto, Chicago) over (Seattle, Fremont, SanJose, LosAngeles, Dallas, Chicago).

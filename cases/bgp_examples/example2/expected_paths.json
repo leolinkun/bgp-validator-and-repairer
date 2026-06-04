@@ -1,0 +1,16 @@
+{
+  "checks": [
+    {
+      "source": "Atlanta",
+      "destination": "Indianapol",
+      "preferred_path": [
+        "Atlanta",
+        "Washington",
+        "NewYork",
+        "Chicago",
+        "Indianapol"
+      ],
+      "disfavored_paths": []
+    }
+  ]
+}

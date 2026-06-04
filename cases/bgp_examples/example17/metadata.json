@@ -1,0 +1,9 @@
+{
+  "source_example_id": "example17",
+  "source_case": "example17",
+  "intent_family": "preference",
+  "source": "Sunnyvale",
+  "destination": "Denver",
+  "config_node_count": 12,
+  "original_example_id": "example47"
+}

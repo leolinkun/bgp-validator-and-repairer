@@ -1,0 +1,1 @@
+Configure BGP protocol on all nodes. Apply path selection policies favoring path (Ashburn, Chicago, Toronto, Philadelph) over (Ashburn, Amsterdam, London, NewYork, Boston, Toronto, Philadelph) for Ashburn-to-Philadelph traffic flows.

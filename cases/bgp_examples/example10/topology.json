@@ -1,0 +1,242 @@
+{
+  "nodes": [
+    {
+      "name": "BARRnetPal",
+      "AS": 10
+    },
+    {
+      "name": "CornellThe",
+      "AS": 20
+    },
+    {
+      "name": "JonVonNeum",
+      "AS": 30
+    },
+    {
+      "name": "MIDnetLinc",
+      "AS": 40
+    },
+    {
+      "name": "MeritUnivo",
+      "AS": 50
+    },
+    {
+      "name": "NCARBoulde",
+      "AS": 60
+    },
+    {
+      "name": "NCSAUniver",
+      "AS": 70
+    },
+    {
+      "name": "NorthWestN",
+      "AS": 80
+    },
+    {
+      "name": "PeerNorthWestN",
+      "AS": 10010
+    },
+    {
+      "name": "Pittsburgh",
+      "AS": 90
+    },
+    {
+      "name": "SEQSUINETR",
+      "AS": 100
+    },
+    {
+      "name": "SURANETGeo",
+      "AS": 110
+    },
+    {
+      "name": "SanDiegoSu",
+      "AS": 120
+    },
+    {
+      "name": "WestnetSal",
+      "AS": 130
+    }
+  ],
+  "edges": [
+    {
+      "node1": {
+        "name": "BARRnetPal",
+        "interface": "Fa0/0",
+        "ip address": "10.0.0.18/31"
+      },
+      "node2": {
+        "name": "MeritUnivo",
+        "interface": "Fa0/0",
+        "ip address": "10.0.0.19/31"
+      }
+    },
+    {
+      "node1": {
+        "name": "BARRnetPal",
+        "interface": "Fa0/1",
+        "ip address": "10.0.0.20/31"
+      },
+      "node2": {
+        "name": "SanDiegoSu",
+        "interface": "Fa0/0",
+        "ip address": "10.0.0.21/31"
+      }
+    },
+    {
+      "node1": {
+        "name": "CornellThe",
+        "interface": "Fa0/0",
+        "ip address": "10.0.0.9/31"
+      },
+      "node2": {
+        "name": "JonVonNeum",
+        "interface": "Fa0/0",
+        "ip address": "10.0.0.8/31"
+      }
+    },
+    {
+      "node1": {
+        "name": "CornellThe",
+        "interface": "Fa0/1",
+        "ip address": "10.0.0.12/31"
+      },
+      "node2": {
+        "name": "MeritUnivo",
+        "interface": "Fa0/1",
+        "ip address": "10.0.0.13/31"
+      }
+    },
+    {
+      "node1": {
+        "name": "JonVonNeum",
+        "interface": "Fa0/1",
+        "ip address": "10.0.0.6/31"
+      },
+      "node2": {
+        "name": "SURANETGeo",
+        "interface": "Fa0/0",
+        "ip address": "10.0.0.7/31"
+      }
+    },
+    {
+      "node1": {
+        "name": "MIDnetLinc",
+        "interface": "Fa0/0",
+        "ip address": "10.0.0.26/31"
+      },
+      "node2": {
+        "name": "NCSAUniver",
+        "interface": "Fa0/0",
+        "ip address": "10.0.0.27/31"
+      }
+    },
+    {
+      "node1": {
+        "name": "MeritUnivo",
+        "interface": "Fa1/1",
+        "ip address": "10.0.0.11/31"
+      },
+      "node2": {
+        "name": "Pittsburgh",
+        "interface": "Fa0/0",
+        "ip address": "10.0.0.10/31"
+      }
+    },
+    {
+      "node1": {
+        "name": "MeritUnivo",
+        "interface": "Fa1/0",
+        "ip address": "10.0.0.29/31"
+      },
+      "node2": {
+        "name": "NCSAUniver",
+        "interface": "Fa0/1",
+        "ip address": "10.0.0.28/31"
+      }
+    },
+    {
+      "node1": {
+        "name": "NCARBoulde",
+        "interface": "Fa0/1",
+        "ip address": "10.0.0.15/31"
+      },
+      "node2": {
+        "name": "NorthWestN",
+        "interface": "Fa0/0",
+        "ip address": "10.0.0.14/31"
+      }
+    },
+    {
+      "node1": {
+        "name": "NCARBoulde",
+        "interface": "Fa1/0",
+        "ip address": "10.0.0.23/31"
+      },
+      "node2": {
+        "name": "WestnetSal",
+        "interface": "Fa0/0",
+        "ip address": "10.0.0.22/31"
+      }
+    },
+    {
+      "node1": {
+        "name": "NCARBoulde",
+        "interface": "Fa0/0",
+        "ip address": "10.0.0.24/31"
+      },
+      "node2": {
+        "name": "NCSAUniver",
+        "interface": "Fa1/0",
+        "ip address": "10.0.0.25/31"
+      }
+    },
+    {
+      "node1": {
+        "name": "NCSAUniver",
+        "interface": "Fa1/1",
+        "ip address": "10.0.0.3/31"
+      },
+      "node2": {
+        "name": "SEQSUINETR",
+        "interface": "Fa0/0",
+        "ip address": "10.0.0.2/31"
+      }
+    },
+    {
+      "node1": {
+        "name": "NorthWestN",
+        "interface": "Fa0/1",
+        "ip address": "10.0.0.16/31"
+      },
+      "node2": {
+        "name": "PeerNorthWestN",
+        "interface": "Fa0/0",
+        "ip address": "10.0.0.17/31"
+      }
+    },
+    {
+      "node1": {
+        "name": "SEQSUINETR",
+        "interface": "Fa0/1",
+        "ip address": "10.0.0.0/31"
+      },
+      "node2": {
+        "name": "SURANETGeo",
+        "interface": "Fa0/1",
+        "ip address": "10.0.0.1/31"
+      }
+    },
+    {
+      "node1": {
+        "name": "SEQSUINETR",
+        "interface": "Fa1/0",
+        "ip address": "10.0.0.4/31"
+      },
+      "node2": {
+        "name": "SanDiegoSu",
+        "interface": "Fa0/1",
+        "ip address": "10.0.0.5/31"
+      }
+    }
+  ]
+}

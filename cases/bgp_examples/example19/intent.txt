@@ -1,0 +1,1 @@
+Configure BGP protocol on all nodes. Apply path selection policies favoring path (SantaClara, Phoenix, Washington) over (SantaClara, Pittsburgh, Baltimore, Washington) for SantaClara-to-Washington traffic flows.

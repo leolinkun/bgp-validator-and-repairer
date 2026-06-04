@@ -1,0 +1,38 @@
+{
+  "source_case": "example1",
+  "seed": 852672538,
+  "level": 2,
+  "source_example_id": "example1",
+  "fault_nodes": [
+    "Darwin",
+    "Melbourne1"
+  ],
+  "error_families": [
+    "local_semantic"
+  ],
+  "error_operations": [
+    {
+      "node": "Melbourne1",
+      "family": "local_semantic",
+      "rule": "wrong-as-number-Melbourne1",
+      "op_type": "replace_line",
+      "target": "router bgp ASN",
+      "before": "router bgp 120",
+      "after": "router bgp 137",
+      "expected_impact": "Change the local AS number to a wrong value"
+    },
+    {
+      "node": "Darwin",
+      "family": "local_semantic",
+      "rule": "wrong-remote-as-Darwin",
+      "op_type": "replace_line",
+      "target": "neighbor remote-as",
+      "before": " neighbor 10.0.0.34 remote-as 10",
+      "after": " neighbor 10.0.0.34 remote-as 19",
+      "expected_impact": "Change a peer remote-as to the wrong value"
+    }
+  ],
+  "policy_context_used": false,
+  "profile": "cisco_bgp",
+  "generated_at": "2026-05-02T05:56:34.271271+00:00"
+}

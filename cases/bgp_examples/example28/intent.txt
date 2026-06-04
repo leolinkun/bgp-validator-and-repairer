@@ -1,0 +1,1 @@
+Configure BGP protocol on all nodes. Apply path selection policies favoring path (Frankfurt, Amsterdam, London) over (Frankfurt, Paris, London) for Frankfurt-to-London traffic flows.

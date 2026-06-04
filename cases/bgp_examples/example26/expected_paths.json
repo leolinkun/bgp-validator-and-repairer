@@ -1,0 +1,22 @@
+{
+  "checks": [
+    {
+      "source": "PaloAlto",
+      "destination": "Vienna",
+      "preferred_path": [
+        "PaloAlto",
+        "LosAngeles",
+        "Atlanta",
+        "Vienna"
+      ],
+      "disfavored_paths": [
+        [
+          "PaloAlto",
+          "Denver",
+          "Chicago",
+          "Vienna"
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "generated_at": "2026-05-20T02:47:11.126061+00:00",
+  "task_count": 1,
+  "statuses": {
+    "generated": 1
+  },
+  "results": [
+    {
+      "task_id": "task_283",
+      "status": "generated",
+      "attempts": 5,
+      "config_count": 19,
+      "baseline_only": false,
+      "generation_mode": "per-node",
+      "duration_seconds": 1407.591
+    }
+  ]
+}

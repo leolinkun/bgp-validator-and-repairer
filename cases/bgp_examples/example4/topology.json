@@ -1,0 +1,134 @@
+{
+  "nodes": [
+    {
+      "name": "Baltimore",
+      "AS": 10
+    },
+    {
+      "name": "PeerWashington",
+      "AS": 10010
+    },
+    {
+      "name": "Phoenix",
+      "AS": 20
+    },
+    {
+      "name": "Pittsburgh",
+      "AS": 30
+    },
+    {
+      "name": "SantaClara",
+      "AS": 40
+    },
+    {
+      "name": "Seattle",
+      "AS": 50
+    },
+    {
+      "name": "Tucson",
+      "AS": 60
+    },
+    {
+      "name": "Washington",
+      "AS": 70
+    }
+  ],
+  "edges": [
+    {
+      "node1": {
+        "name": "Baltimore",
+        "interface": "Fa0/1",
+        "ip address": "10.0.0.11/31"
+      },
+      "node2": {
+        "name": "Washington",
+        "interface": "Fa0/0",
+        "ip address": "10.0.0.10/31"
+      }
+    },
+    {
+      "node1": {
+        "name": "Baltimore",
+        "interface": "Fa0/0",
+        "ip address": "10.0.0.14/31"
+      },
+      "node2": {
+        "name": "Pittsburgh",
+        "interface": "Fa0/0",
+        "ip address": "10.0.0.15/31"
+      }
+    },
+    {
+      "node1": {
+        "name": "PeerWashington",
+        "interface": "Fa0/0",
+        "ip address": "10.0.0.13/31"
+      },
+      "node2": {
+        "name": "Washington",
+        "interface": "Fa0/1",
+        "ip address": "10.0.0.12/31"
+      }
+    },
+    {
+      "node1": {
+        "name": "Phoenix",
+        "interface": "Fa0/0",
+        "ip address": "10.0.0.3/31"
+      },
+      "node2": {
+        "name": "SantaClara",
+        "interface": "Fa0/0",
+        "ip address": "10.0.0.2/31"
+      }
+    },
+    {
+      "node1": {
+        "name": "Phoenix",
+        "interface": "Fa0/1",
+        "ip address": "10.0.0.6/31"
+      },
+      "node2": {
+        "name": "Tucson",
+        "interface": "Fa0/0",
+        "ip address": "10.0.0.7/31"
+      }
+    },
+    {
+      "node1": {
+        "name": "Phoenix",
+        "interface": "Fa1/0",
+        "ip address": "10.0.0.8/31"
+      },
+      "node2": {
+        "name": "Washington",
+        "interface": "Fa1/0",
+        "ip address": "10.0.0.9/31"
+      }
+    },
+    {
+      "node1": {
+        "name": "Pittsburgh",
+        "interface": "Fa0/1",
+        "ip address": "10.0.0.5/31"
+      },
+      "node2": {
+        "name": "SantaClara",
+        "interface": "Fa0/1",
+        "ip address": "10.0.0.4/31"
+      }
+    },
+    {
+      "node1": {
+        "name": "SantaClara",
+        "interface": "Fa1/0",
+        "ip address": "10.0.0.1/31"
+      },
+      "node2": {
+        "name": "Seattle",
+        "interface": "Fa0/0",
+        "ip address": "10.0.0.0/31"
+      }
+    }
+  ]
+}

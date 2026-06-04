@@ -1,0 +1,51 @@
+{
+  "source_case": "example1",
+  "seed": 852672538,
+  "level": 4,
+  "source_example_id": "example1",
+  "fault_nodes": [
+    "Adelaide1",
+    "Adelaide2",
+    "Canberra1"
+  ],
+  "error_families": [
+    "local_semantic",
+    "policy",
+    "syntax"
+  ],
+  "error_operations": [
+    {
+      "node": "Adelaide1",
+      "family": "syntax",
+      "rule": "typo-neighbor-remote-as-Adelaide1",
+      "op_type": "replace_line",
+      "target": "neighbor remote-as line",
+      "before": " neighbor 10.0.0.37 remote-as 20",
+      "after": " neighbr 10.0.0.37 remote-as 20",
+      "expected_impact": "Introduce an unsupported neighbor keyword typo"
+    },
+    {
+      "node": "Adelaide2",
+      "family": "local_semantic",
+      "rule": "flip-route-map-direction-Adelaide2",
+      "op_type": "replace_line",
+      "target": "route-map direction",
+      "before": " neighbor 10.0.0.41 route-map RMap_Adelaide2_from_Melbourne2 in",
+      "after": " neighbor 10.0.0.41 route-map RMap_Adelaide2_from_Melbourne2 out",
+      "expected_impact": "Reverse the route-map attachment direction"
+    },
+    {
+      "node": "Canberra1",
+      "family": "policy",
+      "rule": "remove-send-community-1-Canberra1-to-Melbourne1",
+      "op_type": "delete_line",
+      "target": "send-community toward Melbourne1",
+      "before": " neighbor 10.0.0.11 send-community",
+      "after": "",
+      "expected_impact": "Break preferred-path policy propagation by removing send-community"
+    }
+  ],
+  "policy_context_used": true,
+  "profile": "cisco_bgp",
+  "generated_at": "2026-05-02T05:56:34.275961+00:00"
+}

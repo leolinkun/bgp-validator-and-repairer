@@ -1,0 +1,20 @@
+{
+  "checks": [
+    {
+      "source": "Calgary",
+      "destination": "Vancouver",
+      "preferred_path": [
+        "Calgary",
+        "Edmonton",
+        "Vancouver"
+      ],
+      "disfavored_paths": [
+        [
+          "Calgary",
+          "Saskatoon",
+          "Vancouver"
+        ]
+      ]
+    }
+  ]
+}

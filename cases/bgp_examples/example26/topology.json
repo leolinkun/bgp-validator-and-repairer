@@ -1,0 +1,118 @@
+{
+  "nodes": [
+    {
+      "name": "Atlanta",
+      "AS": 10
+    },
+    {
+      "name": "Chicago",
+      "AS": 20
+    },
+    {
+      "name": "Denver",
+      "AS": 30
+    },
+    {
+      "name": "LosAngeles",
+      "AS": 40
+    },
+    {
+      "name": "PaloAlto",
+      "AS": 50
+    },
+    {
+      "name": "PeerVienna",
+      "AS": 10010
+    },
+    {
+      "name": "Vienna",
+      "AS": 60
+    }
+  ],
+  "edges": [
+    {
+      "node1": {
+        "name": "Atlanta",
+        "interface": "Fa0/0",
+        "ip address": "10.0.0.5/31"
+      },
+      "node2": {
+        "name": "LosAngeles",
+        "interface": "Fa0/0",
+        "ip address": "10.0.0.4/31"
+      }
+    },
+    {
+      "node1": {
+        "name": "Atlanta",
+        "interface": "Fa0/1",
+        "ip address": "10.0.0.11/31"
+      },
+      "node2": {
+        "name": "Vienna",
+        "interface": "Fa0/0",
+        "ip address": "10.0.0.10/31"
+      }
+    },
+    {
+      "node1": {
+        "name": "Chicago",
+        "interface": "Fa0/0",
+        "ip address": "10.0.0.7/31"
+      },
+      "node2": {
+        "name": "Denver",
+        "interface": "Fa0/0",
+        "ip address": "10.0.0.6/31"
+      }
+    },
+    {
+      "node1": {
+        "name": "Chicago",
+        "interface": "Fa0/1",
+        "ip address": "10.0.0.8/31"
+      },
+      "node2": {
+        "name": "Vienna",
+        "interface": "Fa0/1",
+        "ip address": "10.0.0.9/31"
+      }
+    },
+    {
+      "node1": {
+        "name": "Denver",
+        "interface": "Fa0/1",
+        "ip address": "10.0.0.3/31"
+      },
+      "node2": {
+        "name": "PaloAlto",
+        "interface": "Fa0/0",
+        "ip address": "10.0.0.2/31"
+      }
+    },
+    {
+      "node1": {
+        "name": "LosAngeles",
+        "interface": "Fa0/1",
+        "ip address": "10.0.0.1/31"
+      },
+      "node2": {
+        "name": "PaloAlto",
+        "interface": "Fa0/1",
+        "ip address": "10.0.0.0/31"
+      }
+    },
+    {
+      "node1": {
+        "name": "PeerVienna",
+        "interface": "Fa0/0",
+        "ip address": "10.0.0.13/31"
+      },
+      "node2": {
+        "name": "Vienna",
+        "interface": "Fa1/0",
+        "ip address": "10.0.0.12/31"
+      }
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "checks": [
+    {
+      "source": "Ashburn",
+      "destination": "Philadelph",
+      "preferred_path": [
+        "Ashburn",
+        "Chicago",
+        "Toronto",
+        "Philadelph"
+      ],
+      "disfavored_paths": [
+        [
+          "Ashburn",
+          "Amsterdam",
+          "London",
+          "NewYork",
+          "Boston",
+          "Toronto",
+          "Philadelph"
+        ]
+      ]
+    }
+  ]
+}

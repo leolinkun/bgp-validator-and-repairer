@@ -1,0 +1,1 @@
+The BGP protocol is running on every device. Form BGP connections among the devices and adjust routing policies accordingly to mandate that packets sent from BeaconHill to BlueBellHi follow the predefined path (BeaconHill, Dunkirk, Kent, Wye, NTLWye, Cranbrook, BlueBellHi).

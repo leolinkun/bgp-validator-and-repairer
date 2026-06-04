@@ -1,0 +1,266 @@
+{
+  "nodes": [
+    {
+      "name": "Calgary",
+      "AS": 10
+    },
+    {
+      "name": "Edmonton",
+      "AS": 20
+    },
+    {
+      "name": "Halifax",
+      "AS": 30
+    },
+    {
+      "name": "LosAngeles",
+      "AS": 40
+    },
+    {
+      "name": "Montreal",
+      "AS": 50
+    },
+    {
+      "name": "NewYork",
+      "AS": 60
+    },
+    {
+      "name": "PeerToronto",
+      "AS": 10010
+    },
+    {
+      "name": "Regina",
+      "AS": 70
+    },
+    {
+      "name": "Saskatoon",
+      "AS": 80
+    },
+    {
+      "name": "Seattle",
+      "AS": 90
+    },
+    {
+      "name": "Toronto",
+      "AS": 100
+    },
+    {
+      "name": "Vancouver",
+      "AS": 110
+    },
+    {
+      "name": "Victoria",
+      "AS": 120
+    },
+    {
+      "name": "Winnipeg",
+      "AS": 130
+    }
+  ],
+  "edges": [
+    {
+      "node1": {
+        "name": "Calgary",
+        "interface": "Fa1/1",
+        "ip address": "10.0.0.17/31"
+      },
+      "node2": {
+        "name": "Vancouver",
+        "interface": "Fa0/0",
+        "ip address": "10.0.0.16/31"
+      }
+    },
+    {
+      "node1": {
+        "name": "Calgary",
+        "interface": "Fa0/0",
+        "ip address": "10.0.0.24/31"
+      },
+      "node2": {
+        "name": "Edmonton",
+        "interface": "Fa0/0",
+        "ip address": "10.0.0.25/31"
+      }
+    },
+    {
+      "node1": {
+        "name": "Calgary",
+        "interface": "Fa1/0",
+        "ip address": "10.0.0.26/31"
+      },
+      "node2": {
+        "name": "Saskatoon",
+        "interface": "Fa0/0",
+        "ip address": "10.0.0.27/31"
+      }
+    },
+    {
+      "node1": {
+        "name": "Calgary",
+        "interface": "Fa0/1",
+        "ip address": "10.0.0.28/31"
+      },
+      "node2": {
+        "name": "Regina",
+        "interface": "Fa0/0",
+        "ip address": "10.0.0.29/31"
+      }
+    },
+    {
+      "node1": {
+        "name": "Edmonton",
+        "interface": "Fa0/1",
+        "ip address": "10.0.0.19/31"
+      },
+      "node2": {
+        "name": "Vancouver",
+        "interface": "Fa0/1",
+        "ip address": "10.0.0.18/31"
+      }
+    },
+    {
+      "node1": {
+        "name": "Halifax",
+        "interface": "Fa0/0",
+        "ip address": "10.0.0.4/31"
+      },
+      "node2": {
+        "name": "Toronto",
+        "interface": "Fa0/0",
+        "ip address": "10.0.0.5/31"
+      }
+    },
+    {
+      "node1": {
+        "name": "LosAngeles",
+        "interface": "Fa0/0",
+        "ip address": "10.0.0.6/31"
+      },
+      "node2": {
+        "name": "Vancouver",
+        "interface": "Fa1/0",
+        "ip address": "10.0.0.7/31"
+      }
+    },
+    {
+      "node1": {
+        "name": "Montreal",
+        "interface": "Fa0/0",
+        "ip address": "10.0.0.2/31"
+      },
+      "node2": {
+        "name": "Toronto",
+        "interface": "Fa0/1",
+        "ip address": "10.0.0.3/31"
+      }
+    },
+    {
+      "node1": {
+        "name": "NewYork",
+        "interface": "Fa0/0",
+        "ip address": "10.0.0.0/31"
+      },
+      "node2": {
+        "name": "Toronto",
+        "interface": "Fa1/0",
+        "ip address": "10.0.0.1/31"
+      }
+    },
+    {
+      "node1": {
+        "name": "PeerToronto",
+        "interface": "Fa0/0",
+        "ip address": "10.0.0.11/31"
+      },
+      "node2": {
+        "name": "Toronto",
+        "interface": "Fa1/1",
+        "ip address": "10.0.0.10/31"
+      }
+    },
+    {
+      "node1": {
+        "name": "Regina",
+        "interface": "Fa0/1",
+        "ip address": "10.0.0.23/31"
+      },
+      "node2": {
+        "name": "Vancouver",
+        "interface": "Fa1/1",
+        "ip address": "10.0.0.22/31"
+      }
+    },
+    {
+      "node1": {
+        "name": "Regina",
+        "interface": "Fa1/0",
+        "ip address": "10.0.0.32/31"
+      },
+      "node2": {
+        "name": "Winnipeg",
+        "interface": "Fa0/0",
+        "ip address": "10.0.0.33/31"
+      }
+    },
+    {
+      "node1": {
+        "name": "Saskatoon",
+        "interface": "Fa0/1",
+        "ip address": "10.0.0.9/31"
+      },
+      "node2": {
+        "name": "Toronto",
+        "interface": "Fa2/0",
+        "ip address": "10.0.0.8/31"
+      }
+    },
+    {
+      "node1": {
+        "name": "Saskatoon",
+        "interface": "Fa1/0",
+        "ip address": "10.0.0.21/31"
+      },
+      "node2": {
+        "name": "Vancouver",
+        "interface": "Fa2/0",
+        "ip address": "10.0.0.20/31"
+      }
+    },
+    {
+      "node1": {
+        "name": "Saskatoon",
+        "interface": "Fa1/1",
+        "ip address": "10.0.0.30/31"
+      },
+      "node2": {
+        "name": "Winnipeg",
+        "interface": "Fa0/1",
+        "ip address": "10.0.0.31/31"
+      }
+    },
+    {
+      "node1": {
+        "name": "Seattle",
+        "interface": "Fa0/0",
+        "ip address": "10.0.0.15/31"
+      },
+      "node2": {
+        "name": "Vancouver",
+        "interface": "Fa2/1",
+        "ip address": "10.0.0.14/31"
+      }
+    },
+    {
+      "node1": {
+        "name": "Vancouver",
+        "interface": "Fa3/0",
+        "ip address": "10.0.0.12/31"
+      },
+      "node2": {
+        "name": "Victoria",
+        "interface": "Fa0/0",
+        "ip address": "10.0.0.13/31"
+      }
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+Configure BGP protocol on all nodes. Apply path selection policies favoring path (RAND, SDC, UTAH, ILLINOIS, MIT, BBN, BBNID9) over (RAND, UCLA, SRI, UTAH, ILLINOIS, MIT, BBN, BBNID9) for RAND-to-BBNID9 traffic flows.

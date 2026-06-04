@@ -1,0 +1,374 @@
+{
+  "nodes": [
+    {
+      "name": "Adelaide1",
+      "AS": 10
+    },
+    {
+      "name": "Adelaide2",
+      "AS": 20
+    },
+    {
+      "name": "AliceSprin",
+      "AS": 30
+    },
+    {
+      "name": "Armidale",
+      "AS": 40
+    },
+    {
+      "name": "Brisbane1",
+      "AS": 50
+    },
+    {
+      "name": "Brisbane2",
+      "AS": 60
+    },
+    {
+      "name": "Cairns",
+      "AS": 70
+    },
+    {
+      "name": "Canberra1",
+      "AS": 80
+    },
+    {
+      "name": "Canberra2",
+      "AS": 90
+    },
+    {
+      "name": "Darwin",
+      "AS": 100
+    },
+    {
+      "name": "Hobart",
+      "AS": 110
+    },
+    {
+      "name": "Melbourne1",
+      "AS": 120
+    },
+    {
+      "name": "Melbourne2",
+      "AS": 130
+    },
+    {
+      "name": "PeerSydney2",
+      "AS": 10010
+    },
+    {
+      "name": "Perth1",
+      "AS": 140
+    },
+    {
+      "name": "Perth2",
+      "AS": 150
+    },
+    {
+      "name": "Rockhampto",
+      "AS": 160
+    },
+    {
+      "name": "Sydney1",
+      "AS": 170
+    },
+    {
+      "name": "Sydney2",
+      "AS": 180
+    },
+    {
+      "name": "Townsville",
+      "AS": 190
+    }
+  ],
+  "edges": [
+    {
+      "node1": {
+        "name": "Adelaide1",
+        "interface": "Fa1/1",
+        "ip address": "10.0.0.31/31"
+      },
+      "node2": {
+        "name": "Perth1",
+        "interface": "Fa0/0",
+        "ip address": "10.0.0.30/31"
+      }
+    },
+    {
+      "node1": {
+        "name": "Adelaide1",
+        "interface": "Fa0/1",
+        "ip address": "10.0.0.34/31"
+      },
+      "node2": {
+        "name": "Darwin",
+        "interface": "Fa0/0",
+        "ip address": "10.0.0.35/31"
+      }
+    },
+    {
+      "node1": {
+        "name": "Adelaide1",
+        "interface": "Fa0/0",
+        "ip address": "10.0.0.36/31"
+      },
+      "node2": {
+        "name": "Adelaide2",
+        "interface": "Fa0/0",
+        "ip address": "10.0.0.37/31"
+      }
+    },
+    {
+      "node1": {
+        "name": "Adelaide1",
+        "interface": "Fa1/0",
+        "ip address": "10.0.0.38/31"
+      },
+      "node2": {
+        "name": "Melbourne1",
+        "interface": "Fa0/0",
+        "ip address": "10.0.0.39/31"
+      }
+    },
+    {
+      "node1": {
+        "name": "Adelaide2",
+        "interface": "Fa1/1",
+        "ip address": "10.0.0.33/31"
+      },
+      "node2": {
+        "name": "Perth2",
+        "interface": "Fa0/0",
+        "ip address": "10.0.0.32/31"
+      }
+    },
+    {
+      "node1": {
+        "name": "Adelaide2",
+        "interface": "Fa1/0",
+        "ip address": "10.0.0.40/31"
+      },
+      "node2": {
+        "name": "Melbourne2",
+        "interface": "Fa0/0",
+        "ip address": "10.0.0.41/31"
+      }
+    },
+    {
+      "node1": {
+        "name": "Adelaide2",
+        "interface": "Fa0/1",
+        "ip address": "10.0.0.42/31"
+      },
+      "node2": {
+        "name": "AliceSprin",
+        "interface": "Fa0/0",
+        "ip address": "10.0.0.43/31"
+      }
+    },
+    {
+      "node1": {
+        "name": "AliceSprin",
+        "interface": "Fa0/1",
+        "ip address": "10.0.0.46/31"
+      },
+      "node2": {
+        "name": "Darwin",
+        "interface": "Fa0/1",
+        "ip address": "10.0.0.47/31"
+      }
+    },
+    {
+      "node1": {
+        "name": "Armidale",
+        "interface": "Fa0/0",
+        "ip address": "10.0.0.13/31"
+      },
+      "node2": {
+        "name": "Sydney2",
+        "interface": "Fa0/0",
+        "ip address": "10.0.0.12/31"
+      }
+    },
+    {
+      "node1": {
+        "name": "Brisbane1",
+        "interface": "Fa1/0",
+        "ip address": "10.0.0.3/31"
+      },
+      "node2": {
+        "name": "Sydney1",
+        "interface": "Fa0/0",
+        "ip address": "10.0.0.2/31"
+      }
+    },
+    {
+      "node1": {
+        "name": "Brisbane1",
+        "interface": "Fa0/0",
+        "ip address": "10.0.0.7/31"
+      },
+      "node2": {
+        "name": "Brisbane2",
+        "interface": "Fa0/0",
+        "ip address": "10.0.0.6/31"
+      }
+    },
+    {
+      "node1": {
+        "name": "Brisbane1",
+        "interface": "Fa0/1",
+        "ip address": "10.0.0.22/31"
+      },
+      "node2": {
+        "name": "Rockhampto",
+        "interface": "Fa0/0",
+        "ip address": "10.0.0.23/31"
+      }
+    },
+    {
+      "node1": {
+        "name": "Brisbane2",
+        "interface": "Fa0/1",
+        "ip address": "10.0.0.4/31"
+      },
+      "node2": {
+        "name": "Sydney2",
+        "interface": "Fa0/1",
+        "ip address": "10.0.0.5/31"
+      }
+    },
+    {
+      "node1": {
+        "name": "Cairns",
+        "interface": "Fa0/0",
+        "ip address": "10.0.0.19/31"
+      },
+      "node2": {
+        "name": "Townsville",
+        "interface": "Fa0/0",
+        "ip address": "10.0.0.18/31"
+      }
+    },
+    {
+      "node1": {
+        "name": "Canberra1",
+        "interface": "Fa0/0",
+        "ip address": "10.0.0.8/31"
+      },
+      "node2": {
+        "name": "Canberra2",
+        "interface": "Fa0/0",
+        "ip address": "10.0.0.9/31"
+      }
+    },
+    {
+      "node1": {
+        "name": "Canberra1",
+        "interface": "Fa0/1",
+        "ip address": "10.0.0.10/31"
+      },
+      "node2": {
+        "name": "Melbourne1",
+        "interface": "Fa0/1",
+        "ip address": "10.0.0.11/31"
+      }
+    },
+    {
+      "node1": {
+        "name": "Canberra2",
+        "interface": "Fa0/1",
+        "ip address": "10.0.0.1/31"
+      },
+      "node2": {
+        "name": "Sydney1",
+        "interface": "Fa0/1",
+        "ip address": "10.0.0.0/31"
+      }
+    },
+    {
+      "node1": {
+        "name": "Hobart",
+        "interface": "Fa0/1",
+        "ip address": "10.0.0.24/31"
+      },
+      "node2": {
+        "name": "Melbourne2",
+        "interface": "Fa0/1",
+        "ip address": "10.0.0.25/31"
+      }
+    },
+    {
+      "node1": {
+        "name": "Hobart",
+        "interface": "Fa0/0",
+        "ip address": "10.0.0.26/31"
+      },
+      "node2": {
+        "name": "Melbourne1",
+        "interface": "Fa1/0",
+        "ip address": "10.0.0.27/31"
+      }
+    },
+    {
+      "node1": {
+        "name": "Melbourne1",
+        "interface": "Fa1/1",
+        "ip address": "10.0.0.44/31"
+      },
+      "node2": {
+        "name": "Melbourne2",
+        "interface": "Fa1/0",
+        "ip address": "10.0.0.45/31"
+      }
+    },
+    {
+      "node1": {
+        "name": "Melbourne2",
+        "interface": "Fa1/1",
+        "ip address": "10.0.0.15/31"
+      },
+      "node2": {
+        "name": "Sydney2",
+        "interface": "Fa1/0",
+        "ip address": "10.0.0.14/31"
+      }
+    },
+    {
+      "node1": {
+        "name": "PeerSydney2",
+        "interface": "Fa0/0",
+        "ip address": "10.0.0.17/31"
+      },
+      "node2": {
+        "name": "Sydney2",
+        "interface": "Fa1/1",
+        "ip address": "10.0.0.16/31"
+      }
+    },
+    {
+      "node1": {
+        "name": "Perth1",
+        "interface": "Fa0/1",
+        "ip address": "10.0.0.28/31"
+      },
+      "node2": {
+        "name": "Perth2",
+        "interface": "Fa0/1",
+        "ip address": "10.0.0.29/31"
+      }
+    },
+    {
+      "node1": {
+        "name": "Rockhampto",
+        "interface": "Fa0/1",
+        "ip address": "10.0.0.21/31"
+      },
+      "node2": {
+        "name": "Townsville",
+        "interface": "Fa0/1",
+        "ip address": "10.0.0.20/31"
+      }
+    }
+  ]
+}

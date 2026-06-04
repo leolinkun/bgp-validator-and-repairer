@@ -1,0 +1,20 @@
+{
+  "checks": [
+    {
+      "source": "Frankfurt",
+      "destination": "London",
+      "preferred_path": [
+        "Frankfurt",
+        "Amsterdam",
+        "London"
+      ],
+      "disfavored_paths": [
+        [
+          "Frankfurt",
+          "Paris",
+          "London"
+        ]
+      ]
+    }
+  ]
+}

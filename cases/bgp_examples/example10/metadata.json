@@ -1,0 +1,9 @@
+{
+  "source_example_id": "example10",
+  "source_case": "example10",
+  "intent_family": "strict_path",
+  "source": "BARRnetPal",
+  "destination": "NorthWestN",
+  "config_node_count": 14,
+  "original_example_id": "example40"
+}

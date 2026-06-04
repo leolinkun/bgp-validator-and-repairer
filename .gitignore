@@ -1,0 +1,50 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+
+# Environment files (secrets)
+.env
+.env.*
+.python-version
+
+# Packaging artifacts
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Test and coverage artifacts
+.coverage
+.coverage.*
+htmlcov/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Runtime outputs
+runs/
+batfish_snapshot/
+
+# OS files
+.DS_Store
+
+# Legacy reference files (not used by runtime)
+legacy_refs/
+
+# External dataset (import separately)
+/NetConfBench/
+
+# AI assistant files
+.claude/

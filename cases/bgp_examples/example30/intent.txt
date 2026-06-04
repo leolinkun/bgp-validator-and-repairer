@@ -1,0 +1,1 @@
+Set up BGP process on each router. Configure appropriate routing policies on nodes to ensure that traffic from Dallas to Washington prioritizes route (Dallas, Atlanta, Washington) over (Dallas, SanFrancis, Washington).

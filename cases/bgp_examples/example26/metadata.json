@@ -1,0 +1,9 @@
+{
+  "source_example_id": "example26",
+  "source_case": "example26",
+  "intent_family": "preference",
+  "source": "PaloAlto",
+  "destination": "Vienna",
+  "config_node_count": 7,
+  "original_example_id": "example56"
+}

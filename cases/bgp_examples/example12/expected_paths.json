@@ -1,0 +1,19 @@
+{
+  "checks": [
+    {
+      "source": "RAND",
+      "destination": "UCLA",
+      "preferred_path": [
+        "RAND",
+        "BBNID9",
+        "BBN",
+        "MIT",
+        "ILLINOIS",
+        "UTAH",
+        "SRI",
+        "UCLA"
+      ],
+      "disfavored_paths": []
+    }
+  ]
+}

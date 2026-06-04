@@ -1,0 +1,1 @@
+Configure BGP protocol on all nodes. Apply path selection policies favoring path (StLouis, Reston, NewYork, Cleveland, Chicago) over (StLouis, Dallas, SanJose, SanFrancis, Denver, Chicago) for StLouis-to-Chicago traffic flows.

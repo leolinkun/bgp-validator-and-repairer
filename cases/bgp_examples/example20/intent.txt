@@ -1,0 +1,1 @@
+Each device runs BGP protocol. Establish BGP connections between each device and configure appropriate routing policies to ensure that traffic from Columbus to Detroit prefers the path (Columbus, Bethesda, WhitePlain, Chicago, StLouis, Detroit) over path (Columbus, NewYork, WhitePlain, Chicago, StLouis, Detroit).

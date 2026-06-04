@@ -1,0 +1,9 @@
+{
+  "source_example_id": "example12",
+  "source_case": "example12",
+  "intent_family": "strict_path",
+  "source": "RAND",
+  "destination": "UCLA",
+  "config_node_count": 19,
+  "original_example_id": "example42"
+}

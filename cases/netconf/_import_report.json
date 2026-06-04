@@ -1,0 +1,23 @@
+{
+  "generated_at": "2026-05-20T02:23:18.200376+00:00",
+  "task_count": 1,
+  "statuses": {
+    "imported": 1
+  },
+  "imported_by_type": {
+    "med_manipulation": 1,
+    "path_preference": 1
+  },
+  "skipped_by_type": {},
+  "results": [
+    {
+      "task_id": "task_283",
+      "status": "imported",
+      "case_dir": "/Users/leo/Project/bgpvalidator/cases/netconf/task_283",
+      "imported_properties": 2,
+      "skipped_properties": 0,
+      "skipped": [],
+      "skipped_by_type": {}
+    }
+  ]
+}

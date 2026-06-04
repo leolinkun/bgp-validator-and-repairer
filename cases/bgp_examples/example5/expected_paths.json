@@ -1,0 +1,16 @@
+{
+  "checks": [
+    {
+      "source": "Chicago",
+      "destination": "Dallas",
+      "preferred_path": [
+        "Chicago",
+        "SanFrancis",
+        "LosAngeles",
+        "Phoenix",
+        "Dallas"
+      ],
+      "disfavored_paths": []
+    }
+  ]
+}

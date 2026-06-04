@@ -1,0 +1,1 @@
+Every device operates using the BGP protocol. Set up BGP connections among all devices and define suitable routing policies to guarantee that data traffic from London to Frankfurt strictly adheres to the specified path (London, Amsterdam, Frankfurt).

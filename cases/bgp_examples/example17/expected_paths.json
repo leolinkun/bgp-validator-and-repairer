@@ -1,0 +1,22 @@
+{
+  "checks": [
+    {
+      "source": "Sunnyvale",
+      "destination": "Denver",
+      "preferred_path": [
+        "Sunnyvale",
+        "Seattle",
+        "Denver"
+      ],
+      "disfavored_paths": [
+        [
+          "Sunnyvale",
+          "LosAngeles",
+          "Houston",
+          "KansasCity",
+          "Denver"
+        ]
+      ]
+    }
+  ]
+}

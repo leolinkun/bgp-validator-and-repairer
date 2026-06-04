@@ -1,0 +1,9 @@
+{
+  "source_example_id": "example22",
+  "source_case": "example22",
+  "intent_family": "preference",
+  "source": "BeaconHill",
+  "destination": "BlueBellHi",
+  "config_node_count": 17,
+  "original_example_id": "example52"
+}
