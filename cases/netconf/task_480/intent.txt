@@ -1,0 +1,7 @@
+NetConfBench task_480 requirements.
+Structured policy properties are stored in properties.json and are evaluated in parallel.
+
+0. [Connectivity] Ensure full network connectivity: all eBGP sessions must be established, and any router's Loopback0 address must be reachable from any other AS.
+1. Ensure AS3 does not advertise prefix 10.4.2.0/24 to AS1.
+2. Prevent AS2 from transiting traffic from AS5 to AS3 for prefixes 10.3.1.0/24, 10.3.2.0/24.
+3. Ensure AS5_R1 prefers egress via AS5_R4 over AS5_R2 for prefix 10.2.2.0/24.

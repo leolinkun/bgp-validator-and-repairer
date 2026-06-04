@@ -1,0 +1,6 @@
+NetConfBench task_275 requirements.
+Structured policy properties are stored in properties.json and are evaluated in parallel.
+
+0. [Connectivity] Ensure full network connectivity: all eBGP sessions must be established, and any router's Loopback0 address must be reachable from any other AS.
+1. Ensure route aggregation is active on AS4_R4: aggregate 10.4.1.0/24, 10.4.2.0/24, 10.4.3.0/24 into 10.4.0.0/22 with summary-only.
+2. Ensure community 4:176 is set on AS4_R4 for prefix 10.1.2.0/24 received via BGP.

@@ -25,7 +25,7 @@
 - `fig3-1_live_bgp_architecture.html` (thesis figure)
 - `*.DS_Store`, `*.pyc`, `__pycache__/`, `*.egg-info/` (generated files)
 - `cases/case02..case30/` (kept only case01 as example)
-- `cases/netconf/task_*` (kept only task_000, task_002, task_012 as samples)
+- `cases/netconf/task_*` (all 500 tasks included)
 
 ## Secrets Extracted -> .env.example
 
@@ -70,7 +70,7 @@
 ## Warnings
 
 - [ ] MIMO provider uses a specific base URL (`https://token-plan-cn.xiaomimimo.com/v1`) in `src/bgp_validator/langchain/llm_factory.py` - verify this is appropriate for open-source release
-- [ ] Only 3 sample NetConfBench tasks included (task_000, task_002, task_012) - full dataset requires separate import from NetConfBench repository
+- All 500 NetConfBench tasks included
 - [ ] Only case01 included from legacy cases (case02..case30 excluded)
 
 ## Verification
@@ -86,7 +86,7 @@
 - Files copied: 848
 - Python source files: 113
 - Markdown documentation files: 7
-- Sample cases: 3 netconf tasks + case01 + bgp_examples
+- Sample cases: 500 netconf tasks + case01 + bgp_examples
 
 ## Next Step
 

@@ -1,0 +1,24 @@
+{
+  "source": "netconfbench",
+  "task_id": "task_312",
+  "topo_id": "large_3",
+  "difficulty": "L3",
+  "property_types": [
+    "route_aggregation",
+    "community_tagging"
+  ],
+  "supported_property_types": [
+    "as_path_prepend",
+    "community_tagging",
+    "export_constraint",
+    "isolation",
+    "local_preference",
+    "med_manipulation",
+    "no_transit",
+    "path_preference",
+    "route_aggregation"
+  ],
+  "imported_property_count": 2,
+  "skipped_property_count": 0,
+  "generated_at": "2026-05-13T09:34:31.081387+00:00"
+}

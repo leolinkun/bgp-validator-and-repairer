@@ -1,0 +1,17 @@
+[
+  {
+    "property_id": "prop_7",
+    "type": "local_preference",
+    "scope": {
+      "at": "AS2_R1"
+    },
+    "predicate": {
+      "prefix": "10.3.2.0/24",
+      "prefer_via": "1",
+      "over_via": "3",
+      "prefer_egress": "AS2_R2",
+      "over_egress": "AS2_R3"
+    },
+    "expect": true
+  }
+]

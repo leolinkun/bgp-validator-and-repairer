@@ -1,0 +1,30 @@
+[
+  {
+    "property_id": "prop_3",
+    "type": "local_preference",
+    "scope": {
+      "at": "AS4_R2"
+    },
+    "predicate": {
+      "prefix": "10.1.2.0/24",
+      "prefer_via": 2,
+      "over_via": 3,
+      "prefer_egress": "AS4_R3",
+      "over_egress": "AS4_R4"
+    },
+    "expect": true
+  },
+  {
+    "property_id": "prop_4",
+    "type": "as_path_prepend",
+    "scope": {
+      "from_as": 2,
+      "to_as": 3
+    },
+    "predicate": {
+      "prefix": "10.2.2.0/24",
+      "prepend_count": 2
+    },
+    "expect": true
+  }
+]

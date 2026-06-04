@@ -1,0 +1,5 @@
+NetConfBench task_387 requirements.
+Structured policy properties are stored in properties.json and are evaluated in parallel.
+
+0. [Connectivity] Ensure full network connectivity: all eBGP sessions must be established, and any router's Loopback0 address must be reachable from any other AS.
+1. Use MED to control how AS3 receives 10.5.2.0/24 from AS5: AS3 should prefer ingress via AS3_R2 over AS3_R3. Set appropriate MED values on AS5's export to AS3.

@@ -1,0 +1,677 @@
+{
+  "nodes": [
+    {
+      "name": "AS1_R1",
+      "AS": 1,
+      "lo0": "1.1.1.1/32"
+    },
+    {
+      "name": "AS1_R2",
+      "AS": 1,
+      "lo0": "1.1.2.2/32"
+    },
+    {
+      "name": "AS1_R3",
+      "AS": 1,
+      "lo0": "1.1.3.3/32"
+    },
+    {
+      "name": "AS1_R4",
+      "AS": 1,
+      "lo0": "1.1.4.4/32"
+    },
+    {
+      "name": "AS1_R5",
+      "AS": 1,
+      "lo0": "1.1.5.5/32"
+    },
+    {
+      "name": "AS1_R6",
+      "AS": 1,
+      "lo0": "1.1.6.6/32"
+    },
+    {
+      "name": "AS2_R1",
+      "AS": 2,
+      "lo0": "2.2.1.1/32"
+    },
+    {
+      "name": "AS2_R2",
+      "AS": 2,
+      "lo0": "2.2.2.2/32"
+    },
+    {
+      "name": "AS2_R3",
+      "AS": 2,
+      "lo0": "2.2.3.3/32"
+    },
+    {
+      "name": "AS2_R4",
+      "AS": 2,
+      "lo0": "2.2.4.4/32"
+    },
+    {
+      "name": "AS2_R5",
+      "AS": 2,
+      "lo0": "2.2.5.5/32"
+    },
+    {
+      "name": "AS2_R6",
+      "AS": 2,
+      "lo0": "2.2.6.6/32"
+    },
+    {
+      "name": "AS3_R1",
+      "AS": 3,
+      "lo0": "3.3.1.1/32"
+    },
+    {
+      "name": "AS3_R2",
+      "AS": 3,
+      "lo0": "3.3.2.2/32"
+    },
+    {
+      "name": "AS3_R3",
+      "AS": 3,
+      "lo0": "3.3.3.3/32"
+    },
+    {
+      "name": "AS3_R4",
+      "AS": 3,
+      "lo0": "3.3.4.4/32"
+    },
+    {
+      "name": "AS3_R5",
+      "AS": 3,
+      "lo0": "3.3.5.5/32"
+    },
+    {
+      "name": "AS3_R6",
+      "AS": 3,
+      "lo0": "3.3.6.6/32"
+    },
+    {
+      "name": "AS3_R7",
+      "AS": 3,
+      "lo0": "3.3.7.7/32"
+    },
+    {
+      "name": "AS4_R1",
+      "AS": 4,
+      "lo0": "4.4.1.1/32"
+    },
+    {
+      "name": "AS4_R2",
+      "AS": 4,
+      "lo0": "4.4.2.2/32"
+    },
+    {
+      "name": "AS4_R3",
+      "AS": 4,
+      "lo0": "4.4.3.3/32"
+    },
+    {
+      "name": "AS4_R4",
+      "AS": 4,
+      "lo0": "4.4.4.4/32"
+    },
+    {
+      "name": "AS4_R5",
+      "AS": 4,
+      "lo0": "4.4.5.5/32"
+    },
+    {
+      "name": "AS4_R6",
+      "AS": 4,
+      "lo0": "4.4.6.6/32"
+    },
+    {
+      "name": "AS5_R1",
+      "AS": 5,
+      "lo0": "5.5.1.1/32"
+    },
+    {
+      "name": "AS5_R2",
+      "AS": 5,
+      "lo0": "5.5.2.2/32"
+    },
+    {
+      "name": "AS5_R3",
+      "AS": 5,
+      "lo0": "5.5.3.3/32"
+    },
+    {
+      "name": "AS5_R4",
+      "AS": 5,
+      "lo0": "5.5.4.4/32"
+    },
+    {
+      "name": "AS5_R5",
+      "AS": 5,
+      "lo0": "5.5.5.5/32"
+    },
+    {
+      "name": "AS5_R6",
+      "AS": 5,
+      "lo0": "5.5.6.6/32"
+    }
+  ],
+  "edges": [
+    {
+      "node1": {
+        "name": "AS1_R1",
+        "interface": "GigabitEthernet0/1",
+        "ip address": "192.168.1.1/30"
+      },
+      "node2": {
+        "name": "AS1_R5",
+        "interface": "GigabitEthernet0/1",
+        "ip address": "192.168.1.2/30"
+      }
+    },
+    {
+      "node1": {
+        "name": "AS1_R1",
+        "interface": "GigabitEthernet0/2",
+        "ip address": "192.168.1.5/30"
+      },
+      "node2": {
+        "name": "AS1_R3",
+        "interface": "GigabitEthernet0/1",
+        "ip address": "192.168.1.6/30"
+      }
+    },
+    {
+      "node1": {
+        "name": "AS1_R2",
+        "interface": "GigabitEthernet0/1",
+        "ip address": "192.168.1.9/30"
+      },
+      "node2": {
+        "name": "AS1_R3",
+        "interface": "GigabitEthernet0/2",
+        "ip address": "192.168.1.10/30"
+      }
+    },
+    {
+      "node1": {
+        "name": "AS1_R2",
+        "interface": "GigabitEthernet0/2",
+        "ip address": "192.168.1.13/30"
+      },
+      "node2": {
+        "name": "AS1_R6",
+        "interface": "GigabitEthernet0/1",
+        "ip address": "192.168.1.14/30"
+      }
+    },
+    {
+      "node1": {
+        "name": "AS1_R2",
+        "interface": "GigabitEthernet0/3",
+        "ip address": "192.168.1.17/30"
+      },
+      "node2": {
+        "name": "AS1_R5",
+        "interface": "GigabitEthernet0/2",
+        "ip address": "192.168.1.18/30"
+      }
+    },
+    {
+      "node1": {
+        "name": "AS1_R4",
+        "interface": "GigabitEthernet0/1",
+        "ip address": "192.168.1.21/30"
+      },
+      "node2": {
+        "name": "AS1_R5",
+        "interface": "GigabitEthernet0/3",
+        "ip address": "192.168.1.22/30"
+      }
+    },
+    {
+      "node1": {
+        "name": "AS2_R1",
+        "interface": "GigabitEthernet0/1",
+        "ip address": "192.168.2.1/30"
+      },
+      "node2": {
+        "name": "AS2_R3",
+        "interface": "GigabitEthernet0/1",
+        "ip address": "192.168.2.2/30"
+      }
+    },
+    {
+      "node1": {
+        "name": "AS2_R2",
+        "interface": "GigabitEthernet0/1",
+        "ip address": "192.168.2.5/30"
+      },
+      "node2": {
+        "name": "AS2_R3",
+        "interface": "GigabitEthernet0/2",
+        "ip address": "192.168.2.6/30"
+      }
+    },
+    {
+      "node1": {
+        "name": "AS2_R2",
+        "interface": "GigabitEthernet0/2",
+        "ip address": "192.168.2.9/30"
+      },
+      "node2": {
+        "name": "AS2_R4",
+        "interface": "GigabitEthernet0/1",
+        "ip address": "192.168.2.10/30"
+      }
+    },
+    {
+      "node1": {
+        "name": "AS2_R4",
+        "interface": "GigabitEthernet0/2",
+        "ip address": "192.168.2.13/30"
+      },
+      "node2": {
+        "name": "AS2_R6",
+        "interface": "GigabitEthernet0/1",
+        "ip address": "192.168.2.14/30"
+      }
+    },
+    {
+      "node1": {
+        "name": "AS2_R4",
+        "interface": "GigabitEthernet0/3",
+        "ip address": "192.168.2.17/30"
+      },
+      "node2": {
+        "name": "AS2_R5",
+        "interface": "GigabitEthernet0/1",
+        "ip address": "192.168.2.18/30"
+      }
+    },
+    {
+      "node1": {
+        "name": "AS2_R5",
+        "interface": "GigabitEthernet0/2",
+        "ip address": "192.168.2.21/30"
+      },
+      "node2": {
+        "name": "AS2_R6",
+        "interface": "GigabitEthernet0/2",
+        "ip address": "192.168.2.22/30"
+      }
+    },
+    {
+      "node1": {
+        "name": "AS3_R1",
+        "interface": "GigabitEthernet0/1",
+        "ip address": "192.168.3.1/30"
+      },
+      "node2": {
+        "name": "AS3_R3",
+        "interface": "GigabitEthernet0/1",
+        "ip address": "192.168.3.2/30"
+      }
+    },
+    {
+      "node1": {
+        "name": "AS3_R1",
+        "interface": "GigabitEthernet0/2",
+        "ip address": "192.168.3.5/30"
+      },
+      "node2": {
+        "name": "AS3_R4",
+        "interface": "GigabitEthernet0/1",
+        "ip address": "192.168.3.6/30"
+      }
+    },
+    {
+      "node1": {
+        "name": "AS3_R2",
+        "interface": "GigabitEthernet0/1",
+        "ip address": "192.168.3.9/30"
+      },
+      "node2": {
+        "name": "AS3_R6",
+        "interface": "GigabitEthernet0/1",
+        "ip address": "192.168.3.10/30"
+      }
+    },
+    {
+      "node1": {
+        "name": "AS3_R2",
+        "interface": "GigabitEthernet0/2",
+        "ip address": "192.168.3.13/30"
+      },
+      "node2": {
+        "name": "AS3_R5",
+        "interface": "GigabitEthernet0/1",
+        "ip address": "192.168.3.14/30"
+      }
+    },
+    {
+      "node1": {
+        "name": "AS3_R3",
+        "interface": "GigabitEthernet0/2",
+        "ip address": "192.168.3.17/30"
+      },
+      "node2": {
+        "name": "AS3_R5",
+        "interface": "GigabitEthernet0/2",
+        "ip address": "192.168.3.18/30"
+      }
+    },
+    {
+      "node1": {
+        "name": "AS3_R4",
+        "interface": "GigabitEthernet0/2",
+        "ip address": "192.168.3.21/30"
+      },
+      "node2": {
+        "name": "AS3_R7",
+        "interface": "GigabitEthernet0/1",
+        "ip address": "192.168.3.22/30"
+      }
+    },
+    {
+      "node1": {
+        "name": "AS3_R5",
+        "interface": "GigabitEthernet0/3",
+        "ip address": "192.168.3.25/30"
+      },
+      "node2": {
+        "name": "AS3_R7",
+        "interface": "GigabitEthernet0/2",
+        "ip address": "192.168.3.26/30"
+      }
+    },
+    {
+      "node1": {
+        "name": "AS3_R6",
+        "interface": "GigabitEthernet0/2",
+        "ip address": "192.168.3.29/30"
+      },
+      "node2": {
+        "name": "AS3_R7",
+        "interface": "GigabitEthernet0/3",
+        "ip address": "192.168.3.30/30"
+      }
+    },
+    {
+      "node1": {
+        "name": "AS4_R1",
+        "interface": "GigabitEthernet0/1",
+        "ip address": "192.168.4.1/30"
+      },
+      "node2": {
+        "name": "AS4_R5",
+        "interface": "GigabitEthernet0/1",
+        "ip address": "192.168.4.2/30"
+      }
+    },
+    {
+      "node1": {
+        "name": "AS4_R2",
+        "interface": "GigabitEthernet0/1",
+        "ip address": "192.168.4.5/30"
+      },
+      "node2": {
+        "name": "AS4_R6",
+        "interface": "GigabitEthernet0/1",
+        "ip address": "192.168.4.6/30"
+      }
+    },
+    {
+      "node1": {
+        "name": "AS4_R2",
+        "interface": "GigabitEthernet0/2",
+        "ip address": "192.168.4.9/30"
+      },
+      "node2": {
+        "name": "AS4_R3",
+        "interface": "GigabitEthernet0/1",
+        "ip address": "192.168.4.10/30"
+      }
+    },
+    {
+      "node1": {
+        "name": "AS4_R2",
+        "interface": "GigabitEthernet0/3",
+        "ip address": "192.168.4.13/30"
+      },
+      "node2": {
+        "name": "AS4_R5",
+        "interface": "GigabitEthernet0/2",
+        "ip address": "192.168.4.14/30"
+      }
+    },
+    {
+      "node1": {
+        "name": "AS4_R3",
+        "interface": "GigabitEthernet0/2",
+        "ip address": "192.168.4.17/30"
+      },
+      "node2": {
+        "name": "AS4_R4",
+        "interface": "GigabitEthernet0/1",
+        "ip address": "192.168.4.18/30"
+      }
+    },
+    {
+      "node1": {
+        "name": "AS4_R5",
+        "interface": "GigabitEthernet0/3",
+        "ip address": "192.168.4.21/30"
+      },
+      "node2": {
+        "name": "AS4_R6",
+        "interface": "GigabitEthernet0/2",
+        "ip address": "192.168.4.22/30"
+      }
+    },
+    {
+      "node1": {
+        "name": "AS5_R1",
+        "interface": "GigabitEthernet0/1",
+        "ip address": "192.168.5.1/30"
+      },
+      "node2": {
+        "name": "AS5_R3",
+        "interface": "GigabitEthernet0/1",
+        "ip address": "192.168.5.2/30"
+      }
+    },
+    {
+      "node1": {
+        "name": "AS5_R1",
+        "interface": "GigabitEthernet0/2",
+        "ip address": "192.168.5.5/30"
+      },
+      "node2": {
+        "name": "AS5_R6",
+        "interface": "GigabitEthernet0/1",
+        "ip address": "192.168.5.6/30"
+      }
+    },
+    {
+      "node1": {
+        "name": "AS5_R2",
+        "interface": "GigabitEthernet0/1",
+        "ip address": "192.168.5.9/30"
+      },
+      "node2": {
+        "name": "AS5_R6",
+        "interface": "GigabitEthernet0/2",
+        "ip address": "192.168.5.10/30"
+      }
+    },
+    {
+      "node1": {
+        "name": "AS5_R2",
+        "interface": "GigabitEthernet0/2",
+        "ip address": "192.168.5.13/30"
+      },
+      "node2": {
+        "name": "AS5_R4",
+        "interface": "GigabitEthernet0/1",
+        "ip address": "192.168.5.14/30"
+      }
+    },
+    {
+      "node1": {
+        "name": "AS5_R3",
+        "interface": "GigabitEthernet0/2",
+        "ip address": "192.168.5.17/30"
+      },
+      "node2": {
+        "name": "AS5_R5",
+        "interface": "GigabitEthernet0/1",
+        "ip address": "192.168.5.18/30"
+      }
+    },
+    {
+      "node1": {
+        "name": "AS5_R5",
+        "interface": "GigabitEthernet0/2",
+        "ip address": "192.168.5.21/30"
+      },
+      "node2": {
+        "name": "AS5_R6",
+        "interface": "GigabitEthernet0/3",
+        "ip address": "192.168.5.22/30"
+      }
+    },
+    {
+      "node1": {
+        "name": "AS1_R1",
+        "interface": "GigabitEthernet0/3",
+        "ip address": "172.16.13.1/30"
+      },
+      "node2": {
+        "name": "AS3_R2",
+        "interface": "GigabitEthernet0/3",
+        "ip address": "172.16.13.2/30"
+      }
+    },
+    {
+      "node1": {
+        "name": "AS1_R4",
+        "interface": "GigabitEthernet0/2",
+        "ip address": "172.16.13.5/30"
+      },
+      "node2": {
+        "name": "AS3_R6",
+        "interface": "GigabitEthernet0/3",
+        "ip address": "172.16.13.6/30"
+      }
+    },
+    {
+      "node1": {
+        "name": "AS1_R6",
+        "interface": "GigabitEthernet0/2",
+        "ip address": "172.16.13.9/30"
+      },
+      "node2": {
+        "name": "AS3_R1",
+        "interface": "GigabitEthernet0/3",
+        "ip address": "172.16.13.10/30"
+      }
+    },
+    {
+      "node1": {
+        "name": "AS1_R6",
+        "interface": "GigabitEthernet0/3",
+        "ip address": "172.16.14.1/30"
+      },
+      "node2": {
+        "name": "AS4_R4",
+        "interface": "GigabitEthernet0/2",
+        "ip address": "172.16.14.2/30"
+      }
+    },
+    {
+      "node1": {
+        "name": "AS2_R1",
+        "interface": "GigabitEthernet0/2",
+        "ip address": "172.16.23.1/30"
+      },
+      "node2": {
+        "name": "AS3_R2",
+        "interface": "GigabitEthernet0/4",
+        "ip address": "172.16.23.2/30"
+      }
+    },
+    {
+      "node1": {
+        "name": "AS2_R3",
+        "interface": "GigabitEthernet0/3",
+        "ip address": "172.16.23.5/30"
+      },
+      "node2": {
+        "name": "AS3_R1",
+        "interface": "GigabitEthernet0/4",
+        "ip address": "172.16.23.6/30"
+      }
+    },
+    {
+      "node1": {
+        "name": "AS2_R1",
+        "interface": "GigabitEthernet0/3",
+        "ip address": "172.16.25.1/30"
+      },
+      "node2": {
+        "name": "AS5_R4",
+        "interface": "GigabitEthernet0/2",
+        "ip address": "172.16.25.2/30"
+      }
+    },
+    {
+      "node1": {
+        "name": "AS2_R5",
+        "interface": "GigabitEthernet0/3",
+        "ip address": "172.16.25.5/30"
+      },
+      "node2": {
+        "name": "AS5_R5",
+        "interface": "GigabitEthernet0/3",
+        "ip address": "172.16.25.6/30"
+      }
+    },
+    {
+      "node1": {
+        "name": "AS4_R6",
+        "interface": "GigabitEthernet0/3",
+        "ip address": "172.16.45.1/30"
+      },
+      "node2": {
+        "name": "AS5_R4",
+        "interface": "GigabitEthernet0/3",
+        "ip address": "172.16.45.2/30"
+      }
+    },
+    {
+      "node1": {
+        "name": "AS4_R1",
+        "interface": "GigabitEthernet0/2",
+        "ip address": "172.16.45.5/30"
+      },
+      "node2": {
+        "name": "AS5_R5",
+        "interface": "GigabitEthernet0/4",
+        "ip address": "172.16.45.6/30"
+      }
+    },
+    {
+      "node1": {
+        "name": "AS4_R4",
+        "interface": "GigabitEthernet0/3",
+        "ip address": "172.16.45.9/30"
+      },
+      "node2": {
+        "name": "AS5_R2",
+        "interface": "GigabitEthernet0/3",
+        "ip address": "172.16.45.10/30"
+      }
+    }
+  ]
+}

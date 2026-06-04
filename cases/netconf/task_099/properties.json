@@ -1,0 +1,18 @@
+[
+  {
+    "property_id": "prop_2",
+    "type": "no_transit",
+    "scope": {
+      "src_as": "5",
+      "dst_as": "2",
+      "forbidden_as": "3"
+    },
+    "predicate": {
+      "prefixes": [
+        "10.2.1.0/24",
+        "10.2.2.0/24"
+      ]
+    },
+    "expect": true
+  }
+]

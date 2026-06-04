@@ -1,0 +1,32 @@
+[
+  {
+    "property_id": "prop_4",
+    "type": "med_manipulation",
+    "scope": {
+      "from_as": 5,
+      "to_as": 3,
+      "at": "AS3_R1"
+    },
+    "predicate": {
+      "prefix": "10.5.2.0/24",
+      "preferred_ingress": "AS3_R3",
+      "other_ingress": "AS3_R5",
+      "src_border_preferred": "AS5_R7",
+      "src_border_other": "AS5_R7"
+    },
+    "expect": true
+  },
+  {
+    "property_id": "prop_5",
+    "type": "path_preference",
+    "scope": {
+      "at": "AS3_R4"
+    },
+    "predicate": {
+      "prefix": "10.5.1.0/24",
+      "prefer_egress": "AS3_R3",
+      "over_egress": "AS3_R5"
+    },
+    "expect": true
+  }
+]

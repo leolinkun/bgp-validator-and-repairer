@@ -1,0 +1,15 @@
+[
+  {
+    "property_id": "prop_3",
+    "type": "path_preference",
+    "scope": {
+      "at": "AS1_R1"
+    },
+    "predicate": {
+      "prefix": "10.2.2.0/24",
+      "prefer_egress": "AS1_R2",
+      "over_egress": "AS1_R3"
+    },
+    "expect": true
+  }
+]

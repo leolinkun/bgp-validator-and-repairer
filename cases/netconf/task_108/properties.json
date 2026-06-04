@@ -1,0 +1,15 @@
+[
+  {
+    "property_id": "prop_0",
+    "type": "export_constraint",
+    "scope": {
+      "from_as": "2",
+      "to_as": "1"
+    },
+    "predicate": {
+      "prefix": "10.4.3.0/24",
+      "action": "deny"
+    },
+    "expect": true
+  }
+]

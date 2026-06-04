@@ -1,0 +1,25 @@
+[
+  {
+    "property_id": "prop_4",
+    "type": "community_tagging",
+    "scope": {
+      "at": "AS3_R1"
+    },
+    "predicate": {
+      "prefix": "10.2.2.0/24",
+      "community": "3:474"
+    },
+    "expect": true
+  },
+  {
+    "property_id": "prop_5",
+    "type": "isolation",
+    "scope": {
+      "at": "AS4_R4"
+    },
+    "predicate": {
+      "prefix": "10.5.3.0/24"
+    },
+    "expect": true
+  }
+]

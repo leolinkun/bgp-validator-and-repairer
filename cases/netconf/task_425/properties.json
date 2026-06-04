@@ -1,0 +1,31 @@
+[
+  {
+    "property_id": "prop_1",
+    "type": "no_transit",
+    "scope": {
+      "src_as": 4,
+      "dst_as": 1,
+      "forbidden_as": 3
+    },
+    "predicate": {
+      "prefixes": [
+        "10.1.1.0/24",
+        "10.1.2.0/24"
+      ]
+    },
+    "expect": true
+  },
+  {
+    "property_id": "prop_2",
+    "type": "export_constraint",
+    "scope": {
+      "from_as": 4,
+      "to_as": 3
+    },
+    "predicate": {
+      "prefix": "10.2.2.0/24",
+      "action": "deny"
+    },
+    "expect": true
+  }
+]

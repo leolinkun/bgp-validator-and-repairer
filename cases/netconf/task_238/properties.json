@@ -1,0 +1,47 @@
+[
+  {
+    "property_id": "prop_8",
+    "type": "local_preference",
+    "scope": {
+      "at": "AS4_R5"
+    },
+    "predicate": {
+      "prefix": "10.1.2.0/24",
+      "prefer_via": 1,
+      "over_via": 5,
+      "prefer_egress": "AS4_R2",
+      "over_egress": "AS4_R6"
+    },
+    "expect": true
+  },
+  {
+    "property_id": "prop_9",
+    "type": "as_path_prepend",
+    "scope": {
+      "from_as": 4,
+      "to_as": 5
+    },
+    "predicate": {
+      "prefix": "10.4.2.0/24",
+      "prepend_count": 4
+    },
+    "expect": true
+  },
+  {
+    "property_id": "prop_10",
+    "type": "med_manipulation",
+    "scope": {
+      "from_as": 4,
+      "to_as": 5,
+      "at": "AS5_R1"
+    },
+    "predicate": {
+      "prefix": "10.4.2.0/24",
+      "preferred_ingress": "AS5_R2",
+      "other_ingress": "AS5_R5",
+      "src_border_preferred": "AS4_R2",
+      "src_border_other": "AS4_R7"
+    },
+    "expect": true
+  }
+]

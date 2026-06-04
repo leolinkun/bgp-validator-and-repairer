@@ -1,0 +1,48 @@
+[
+  {
+    "property_id": "prop_9",
+    "type": "no_transit",
+    "scope": {
+      "src_as": 4,
+      "dst_as": 2,
+      "forbidden_as": 5
+    },
+    "predicate": {
+      "prefixes": [
+        "10.2.1.0/24",
+        "10.2.2.0/24"
+      ]
+    },
+    "expect": true
+  },
+  {
+    "property_id": "prop_10",
+    "type": "med_manipulation",
+    "scope": {
+      "from_as": 2,
+      "to_as": 5,
+      "at": "AS5_R1"
+    },
+    "predicate": {
+      "prefix": "10.2.2.0/24",
+      "preferred_ingress": "AS5_R2",
+      "other_ingress": "AS5_R5",
+      "src_border_preferred": "AS2_R4",
+      "src_border_other": "AS2_R3"
+    },
+    "expect": true
+  },
+  {
+    "property_id": "prop_11",
+    "type": "path_preference",
+    "scope": {
+      "at": "AS1_R1"
+    },
+    "predicate": {
+      "prefix": "10.3.2.0/24",
+      "prefer_egress": "AS1_R4",
+      "over_egress": "AS1_R3"
+    },
+    "expect": true
+  }
+]

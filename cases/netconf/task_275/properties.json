@@ -1,0 +1,31 @@
+[
+  {
+    "property_id": "prop_2",
+    "type": "route_aggregation",
+    "scope": {
+      "at": "AS4_R4"
+    },
+    "predicate": {
+      "aggregate": "10.4.0.0/22",
+      "components": [
+        "10.4.1.0/24",
+        "10.4.2.0/24",
+        "10.4.3.0/24"
+      ],
+      "suppress_components": true
+    },
+    "expect": true
+  },
+  {
+    "property_id": "prop_3",
+    "type": "community_tagging",
+    "scope": {
+      "at": "AS4_R4"
+    },
+    "predicate": {
+      "prefix": "10.1.2.0/24",
+      "community": "4:176"
+    },
+    "expect": true
+  }
+]

@@ -1,0 +1,19 @@
+[
+  {
+    "property_id": "prop_8",
+    "type": "med_manipulation",
+    "scope": {
+      "from_as": "4",
+      "to_as": "1",
+      "at": "AS1_R3"
+    },
+    "predicate": {
+      "prefix": "10.4.2.0/24",
+      "preferred_ingress": "AS1_R4",
+      "other_ingress": "AS1_R2",
+      "src_border_preferred": "AS4_R3",
+      "src_border_other": "AS4_R6"
+    },
+    "expect": true
+  }
+]

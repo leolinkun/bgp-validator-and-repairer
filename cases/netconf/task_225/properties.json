@@ -1,0 +1,44 @@
+[
+  {
+    "property_id": "prop_6",
+    "type": "export_constraint",
+    "scope": {
+      "from_as": 2,
+      "to_as": 3
+    },
+    "predicate": {
+      "prefix": "10.5.2.0/24",
+      "action": "deny"
+    },
+    "expect": true
+  },
+  {
+    "property_id": "prop_7",
+    "type": "no_transit",
+    "scope": {
+      "src_as": 5,
+      "dst_as": 4,
+      "forbidden_as": 2
+    },
+    "predicate": {
+      "prefixes": [
+        "10.4.1.0/24",
+        "10.4.2.0/24"
+      ]
+    },
+    "expect": true
+  },
+  {
+    "property_id": "prop_8",
+    "type": "path_preference",
+    "scope": {
+      "at": "AS3_R1"
+    },
+    "predicate": {
+      "prefix": "10.5.2.0/24",
+      "prefer_egress": "AS3_R3",
+      "over_egress": "AS3_R2"
+    },
+    "expect": true
+  }
+]

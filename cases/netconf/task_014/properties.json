@@ -1,0 +1,44 @@
+[
+  {
+    "property_id": "prop_7",
+    "type": "route_aggregation",
+    "scope": {
+      "at": "AS1_R6"
+    },
+    "predicate": {
+      "aggregate": "10.1.0.0/22",
+      "components": [
+        "10.1.1.0/24",
+        "10.1.2.0/24",
+        "10.1.3.0/24"
+      ],
+      "suppress_components": true
+    },
+    "expect": true
+  },
+  {
+    "property_id": "prop_8",
+    "type": "community_tagging",
+    "scope": {
+      "at": "AS4_R4"
+    },
+    "predicate": {
+      "prefix": "10.2.2.0/24",
+      "community": "4:352"
+    },
+    "expect": true
+  },
+  {
+    "property_id": "prop_9",
+    "type": "export_constraint",
+    "scope": {
+      "from_as": 4,
+      "to_as": 1
+    },
+    "predicate": {
+      "prefix": "10.2.2.0/24",
+      "action": "deny"
+    },
+    "expect": true
+  }
+]

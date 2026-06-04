@@ -1,0 +1,5 @@
+NetConfBench task_165 requirements.
+Structured policy properties are stored in properties.json and are evaluated in parallel.
+
+0. [Connectivity] Ensure full network connectivity: all eBGP sessions must be established, and any router's Loopback0 address must be reachable from any other AS.
+1. Ensure AS4 prepends its ASN 2 time(s) when advertising 10.4.2.0/24 to AS3. AS3 also peers with AS5, so prepending makes AS3 prefer the alternative shorter path.

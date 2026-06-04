@@ -1,0 +1,28 @@
+[
+  {
+    "property_id": "prop_0",
+    "type": "path_preference",
+    "scope": {
+      "at": "AS2_R4"
+    },
+    "predicate": {
+      "prefix": "10.3.2.0/24",
+      "prefer_egress": "AS2_R2",
+      "over_egress": "AS2_R6"
+    },
+    "expect": true
+  },
+  {
+    "property_id": "prop_1",
+    "type": "export_constraint",
+    "scope": {
+      "from_as": 4,
+      "to_as": 1
+    },
+    "predicate": {
+      "prefix": "10.2.2.0/24",
+      "action": "deny"
+    },
+    "expect": true
+  }
+]

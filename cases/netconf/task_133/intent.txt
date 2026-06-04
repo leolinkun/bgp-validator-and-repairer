@@ -1,0 +1,6 @@
+NetConfBench task_133 requirements.
+Structured policy properties are stored in properties.json and are evaluated in parallel.
+
+0. [Connectivity] Ensure full network connectivity: all eBGP sessions must be established, and any router's Loopback0 address must be reachable from any other AS.
+1. Ensure community 2:660 is set on AS2_R2 for prefix 10.3.2.0/24 received via BGP.
+2. Ensure AS2_R4 does NOT have any route to prefix 10.4.3.0/24.

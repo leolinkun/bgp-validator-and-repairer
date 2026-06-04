@@ -1,0 +1,15 @@
+[
+  {
+    "property_id": "prop_5",
+    "type": "as_path_prepend",
+    "scope": {
+      "from_as": "3",
+      "to_as": "1"
+    },
+    "predicate": {
+      "prefix": "10.3.2.0/24",
+      "prepend_count": 2
+    },
+    "expect": true
+  }
+]

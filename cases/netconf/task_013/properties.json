@@ -1,0 +1,13 @@
+[
+  {
+    "property_id": "prop_2",
+    "type": "isolation",
+    "scope": {
+      "at": "AS1_R5"
+    },
+    "predicate": {
+      "prefix": "10.3.3.0/24"
+    },
+    "expect": true
+  }
+]

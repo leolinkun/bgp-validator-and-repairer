@@ -1,0 +1,14 @@
+[
+  {
+    "property_id": "prop_4",
+    "type": "community_tagging",
+    "scope": {
+      "at": "AS1_R2"
+    },
+    "predicate": {
+      "prefix": "10.4.2.0/24",
+      "community": "1:409"
+    },
+    "expect": true
+  }
+]

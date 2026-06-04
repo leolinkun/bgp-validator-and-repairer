@@ -1,0 +1,19 @@
+[
+  {
+    "property_id": "prop_4",
+    "type": "route_aggregation",
+    "scope": {
+      "at": "AS2_R4"
+    },
+    "predicate": {
+      "aggregate": "10.2.0.0/22",
+      "components": [
+        "10.2.1.0/24",
+        "10.2.2.0/24",
+        "10.2.3.0/24"
+      ],
+      "suppress_components": true
+    },
+    "expect": true
+  }
+]

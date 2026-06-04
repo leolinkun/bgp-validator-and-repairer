@@ -1,0 +1,23 @@
+{
+  "source": "netconfbench",
+  "task_id": "task_479",
+  "topo_id": "zoo_GtsPoland",
+  "difficulty": "L1",
+  "property_types": [
+    "export_constraint"
+  ],
+  "supported_property_types": [
+    "as_path_prepend",
+    "community_tagging",
+    "export_constraint",
+    "isolation",
+    "local_preference",
+    "med_manipulation",
+    "no_transit",
+    "path_preference",
+    "route_aggregation"
+  ],
+  "imported_property_count": 1,
+  "skipped_property_count": 0,
+  "generated_at": "2026-05-13T09:34:31.216941+00:00"
+}

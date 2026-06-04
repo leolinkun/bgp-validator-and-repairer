@@ -1,0 +1,6 @@
+NetConfBench task_404 requirements.
+Structured policy properties are stored in properties.json and are evaluated in parallel.
+
+0. [Connectivity] Ensure full network connectivity: all eBGP sessions must be established, and any router's Loopback0 address must be reachable from any other AS.
+1. Ensure AS3_R3 prefers egress via AS3_R1 over AS3_R2 for prefix 10.2.2.0/24.
+2. Ensure AS2 does not advertise prefix 10.1.2.0/24 to AS1.

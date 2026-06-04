@@ -1,0 +1,5 @@
+NetConfBench task_215 requirements.
+Structured policy properties are stored in properties.json and are evaluated in parallel.
+
+0. [Connectivity] Ensure full network connectivity: all eBGP sessions must be established, and any router's Loopback0 address must be reachable from any other AS.
+1. Use BGP local preference to ensure AS3_R4 prefers the path to 10.1.2.0/24 via AS2 (egress AS3_R1) over AS4 (egress AS3_R2).
