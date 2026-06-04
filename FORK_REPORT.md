@@ -1,7 +1,7 @@
 # Fork Report: langchain-bgp-validator
 
-**Source:** /Users/leo/Project/bgpvalidator
-**Target:** /Users/leo/opensource-staging/bgp-validator-and-repairer
+**Source:** `<original-project-path>`
+**Target:** `<staging-path>`
 **Date:** 2026-06-04
 **License:** MIT
 

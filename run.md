@@ -63,7 +63,7 @@ runs/baseline/
 
 ## 按顺序执行的命令
 
-以下命令都从仓库根目录执行：`/Users/leo/Project/bgpvalidator`。
+以下命令都从仓库根目录执行。
 
 ### 1. 基础回归测试
 
